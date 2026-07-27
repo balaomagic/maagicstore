@@ -179,6 +179,16 @@ const pieces = [
      sizes: [{l:"M",ok:true}, {l:"",ok:false}],  // ok:true = disponível, ok:false = esgotado
      photos: ["assets/camisa-claudia-01.jpeg","assets/camisa-claudia-02.jpeg","assets/camisa-claudia-03.jpeg"]  // fotos na pasta assets/
    },
+   {
+     id: 19,                         // número único, sempre +1 do último
+     cat: "Camisas",                // categoria (aparece na tag da foto)
+     name: "Camiseta Bleed American",
+     price: "R$ 20,00",
+     desc: "",
+     comp: "",
+     sizes: [{l:"G",ok:true}, {l:"",ok:false}],  // ok:true = disponível, ok:false = esgotado
+     photos: ["assets/camisa-bleed-01.jpeg","assets/camisa-bleed-02.jpeg"]  // fotos na pasta assets/
+   },
 ];
 
 function imgUrl(seed){
